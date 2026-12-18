@@ -1,6 +1,12 @@
+#[path = "CLASE01.rs"]
+mod clase01;
+#[path = "CLASE02.rs"]
+mod clase02;
+#[path = "CLASE03.rs"]
+mod clase03;
+
 fn main() {
-    let alquiler: u64 = 90_050;
-    let mantenimiento: u64 = 12_000;
-    let total = alquiler + mantenimiento;
-    println!("S/ {}.{:02}", total / 100, total % 100);
+    clase01::ejecutar();
+    clase02::ejecutar();
+    clase03::ejecutar();
 }
